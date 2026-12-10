@@ -22,12 +22,18 @@ flowchart TD
   C0 --> C1["Confirm both with the user (8.1)"]
   C1 --> C2["Confirm the hard rules with the user (8.2)"]
   C2 --> C3["Write the rules (8.3)"]
-  A -->|Edit| E["Follow editing.md"]
-  A -->|Refactor| R["Follow refactoring.md"]
+  A -->|Edit| E1["Check the parts the edit touches against the criteria (editing.md 1.1)"]
+  E1 --> E2["Tell the user where they break them (editing.md 1.2)"]
+  E2 --> E3["Make the edit without editing defects (editing.md 1.3)"]
+  A -->|Refactor| R1["Audit: one subagent per criterion (refactoring.md 2)"]
+  R1 --> R2["Merge the reports (refactoring.md 3)"]
+  R2 --> R3["Apply the safe changes in a worktree (refactoring.md 4)"]
+  R3 --> R4["Present behavior changes and conflicts to the user (refactoring.md 5)"]
+  R4 --> R5["Apply the user's answers (refactoring.md 6)"]
 ```
 
-1. Edit: [editing.md](references/editing.md)
-2. Refactor: [refactoring.md](references/refactoring.md)
+1. [editing.md](references/editing.md)
+2. [refactoring.md](references/refactoring.md)
 
 ## 3. Naming skills
 
@@ -93,8 +99,9 @@ flowchart TD
    1. Linear steps: a numbered list.
    2. Branches or loops: a Mermaid flowchart.
    3. No sequence (a reference skill): no "Workflow"; the rules go in sections by topic.
-2. Every rule is in "Hard rules", or hangs on a step as a sub-item, or, with no "Workflow", sits in its topic section.
-3. A rule that fits no step means a step is missing or the rule is surplus.
+2. Show every step of every path, also those detailed in a reference file, with the file next to the step.
+3. Every rule is in "Hard rules", or hangs on a step as a sub-item, or, with no "Workflow", sits in its topic section.
+4. A rule that fits no step means a step is missing or the rule is surplus.
 
 ## 7. Writing rules
 
