@@ -11,11 +11,19 @@ description: Use when [what the user asks for, in their words].
 
 ## 2. Workflow
 
-1. [step]
-   1. [rule that holds only in this step]
-   2. If [condition], go to step [n].
-2. [step]
+1. [step] (section 3)
+2. [step] (section 4)
 
-## 3. [Section used by several steps]
+## 3. [Step]
 
-1. [rule]
+1. [rule of this step]
+2. If [condition], go to section [n].
+
+## 4. [Step]
+
+1. [rule of this step]
+2. Follow "[Shared section]".
+
+## 5. [Shared section]
+
+1. [rule used by several steps]
