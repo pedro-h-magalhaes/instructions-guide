@@ -17,7 +17,7 @@ All paths follow sections 3 to 7.
 
 ```mermaid
 flowchart TD
-  A{"Create, edit or refactor a skill?"}
+  S(["Skill is called"]) --> A{"Create, edit or refactor a skill?"}
   A -->|Create| C0["Write the name and the description (8.1)"]
   C0 --> C1["Confirm both with the user (8.1)"]
   C1 --> C2["Confirm the hard rules with the user (8.2)"]
@@ -97,7 +97,7 @@ flowchart TD
 
 1. Write the "Workflow" section by the shape of the skill:
    1. Linear steps: a numbered list.
-   2. Branches or loops: a Mermaid flowchart.
+   2. Branches or loops: a Mermaid flowchart that starts at a "Skill is called" node.
    3. No sequence (a reference skill): no "Workflow"; the rules go in sections by topic.
 2. Show every step of every path, also those detailed in a reference file, with the file next to the step.
 3. Every rule is in "Hard rules", or hangs on a step as a sub-item, or, with no "Workflow", sits in its topic section.
