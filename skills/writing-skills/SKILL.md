@@ -30,10 +30,9 @@ flowchart TD
   R2 --> R3["Apply the safe changes in a worktree (refactoring.md 4)"]
   R3 --> R4["Present behavior changes and conflicts to the user (refactoring.md 5)"]
   R4 --> R5["Apply the user's answers (refactoring.md 6)"]
+  click E1,E2,E3 href "references/editing.md"
+  click R1,R2,R3,R4,R5 href "references/refactoring.md"
 ```
-
-1. [editing.md](references/editing.md)
-2. [refactoring.md](references/refactoring.md)
 
 ## 3. Naming skills
 
