@@ -13,7 +13,6 @@
 ## 3. Rules
 
 1. Research and read the material behind the skill (book, method, documentation) and use it as the source of the content.
-2. Read first Anthropic's official Agent Skills documentation and authoring best practices.
-3. Don't use the repository or other skills as models.
-4. Write the skill.
-5. Before showing the user, check that no dependency on the project or the user is left.
+2. Don't use the repository or other skills as models.
+3. Write the skill.
+4. Before showing the user, check that no dependency on the project or the user is left.
