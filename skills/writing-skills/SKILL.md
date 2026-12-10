@@ -88,8 +88,11 @@ flowchart TD
 
 ## 6. Writing the workflow
 
-1. Every skill with a sequence has a "Workflow" section: a numbered list, or a flowchart when it has branches or loops a list shows poorly.
-2. Every rule hangs on a step, as a sub-item, or is in "Hard rules".
+1. Write the "Workflow" section by the shape of the skill:
+   1. Linear steps: a numbered list.
+   2. Branches or loops: a Mermaid flowchart.
+   3. No sequence (a reference skill): no "Workflow"; the rules go in sections by topic.
+2. Every rule is in "Hard rules", or hangs on a step as a sub-item, or, with no "Workflow", sits in its topic section.
 3. A rule that fits no step means a step is missing or the rule is surplus.
 
 ## 7. Writing examples
