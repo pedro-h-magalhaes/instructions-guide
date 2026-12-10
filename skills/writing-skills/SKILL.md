@@ -19,7 +19,9 @@ description: Use when the user asks to create, write, name, edit, change, clean 
 
 ## 2. Workflow
 
-All paths follow the criteria, and every skill has the structure of [templates/general-skill-template.md](templates/general-skill-template.md).
+1. Follow the workflow below.
+2. Follow the criteria in every path.
+3. Give every skill the structure of [templates/general-skill-template.md](templates/general-skill-template.md).
 
 ```mermaid
 flowchart TD
