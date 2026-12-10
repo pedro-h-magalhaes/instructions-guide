@@ -7,13 +7,13 @@ description: Use when the user asks to create, write, name, clean up, simplify, 
 
 ## Hard rules
 
-- Every file follows [criteria.md](criteria.md).
 - Never tie a file to the project or the user (their files, folders, context or case), unless the user asks.
 
-Two modes:
+## Modes
 
 - **Write**: a new instruction file. Use it whenever a skill is created.
 - **Refactor**: existing files, smaller and less tangled, with the same behavior.
+- Both follow [criteria.md](criteria.md).
 
 ## Naming skills
 
@@ -57,6 +57,7 @@ Two modes:
   2. breaking it ruins the result or can't be undone;
   3. the agent would break it without being told.
 - Every other rule goes in the step it governs.
+- Routing (which mode to use, which file to read) is not a hard rule.
 - With no rule that qualifies, leave the section out.
 - No overview, purpose or "when to use" in the body.
 
