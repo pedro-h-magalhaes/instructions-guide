@@ -12,7 +12,7 @@ Track progress with a checklist of sections 2 to 6.
 ## 2. Audit
 
 1. Launch one subagent per criterion, all in parallel. The criteria are:
-   1. each subsection of section 3 of [SKILL.md](../SKILL.md), with the reference files they point to;
+   1. each of sections 3 to 7 of [SKILL.md](../SKILL.md), with the reference files they point to;
    2. each editing defect in [editing.md](editing.md).
 2. Give each one:
    1. the target file paths
