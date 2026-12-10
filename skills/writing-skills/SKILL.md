@@ -105,20 +105,25 @@ flowchart TD
 
 ## 7. Writing rules
 
+### 7.1 Format
+
 1. Write rules as lists. Keep prose only for information the rules need.
 2. Number every section and every list item, so each rule can be cited by its number (4.2).
 3. One rule per item. Mentally delete one part:
    1. If the rest still makes sense alone, they are two rules: split them into sibling items.
    2. If the rest loses meaning, the part depends on it: make it a sub-item, with the condition in the parent.
 4. Keep each rule to one direct sentence.
-5. Don't write a rule for what the agent already does on its own, even when the user asks for it.
-6. Information is what the agent needs to act (where a file is, what a term means). Explanation is why.
-7. Write the rule that makes the behavior happen, not the user's exact words.
-8. When the user corrects a misunderstanding (they meant X, you understood Y), write only X.
-9. Call each thing by one name everywhere.
-10. When a part is used only at certain moments, split it out following [splitting-files.md](references/splitting-files.md).
-11. When writing an example, follow [writing-examples.md](references/writing-examples.md).
-12. When the skill has a template, follow [writing-templates.md](references/writing-templates.md).
+5. When a part is used only at certain moments, split it out following [splitting-files.md](references/splitting-files.md).
+6. When the skill has a template, follow [writing-templates.md](references/writing-templates.md).
+
+### 7.2 Content
+
+1. Don't write a rule for what the agent already does on its own, even when the user asks for it.
+2. Information is what the agent needs to act (where a file is, what a term means). Explanation is why.
+3. Write the rule that makes the behavior happen, not the user's exact words.
+4. When the user corrects a misunderstanding (they meant X, you understood Y), write only X.
+5. Call each thing by one name everywhere.
+6. When writing an example, follow [writing-examples.md](references/writing-examples.md).
 
 ## 8. Create
 
