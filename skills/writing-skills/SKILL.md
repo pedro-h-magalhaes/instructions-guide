@@ -117,10 +117,9 @@ flowchart TD
    3. No sequence (a reference skill): no "Workflow"; the rules go in sections by topic.
 2. Show every step of every path, also those detailed in a reference file, with the file next to the step.
 3. Put each rule in one place:
-   1. "Hard rules", when it holds in the whole skill;
-   2. under its step, when it holds in one step;
-   3. a section or file the steps point to, when several steps use it;
-   4. a section by topic, when the skill has no "Workflow".
+   1. under its step, when it holds in one step;
+   2. a section or file the steps point to, when several steps use it;
+   3. a section by topic, when the skill has no "Workflow".
 4. A rule that fits no step means a step is missing or the rule is surplus.
 
 ## 7. Rules criteria
