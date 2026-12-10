@@ -81,6 +81,7 @@ description: Use when the user asks to create, write, name, clean up, simplify, 
   - the "Drafter rules" below, copied verbatim
   - for a skill, the "Naming skills", "Writing skill descriptions" and "Writing the hard rules section" sections, copied verbatim
   - the path of [criteria.md](criteria.md)
+  - for a skill, the path of [templates/skill.md](templates/skill.md), to fill in
 
 Drafter rules:
 
