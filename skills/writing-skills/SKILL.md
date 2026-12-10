@@ -120,7 +120,12 @@ flowchart TD
    1. If the rest still makes sense alone, they are two rules: split them into sibling items.
    2. If the rest loses meaning, the part depends on it: make it a sub-item, with the condition in the parent.
 4. Keep each rule to one direct sentence.
-5. Write each exception as a sub-item of its rule, starting with "Except".
+5. Write each exception as a sub-item of its rule, in this mold:
+
+   ```
+   1. [rule]
+      1. Except [case].
+   ```
 6. When a part is used only at certain moments, split it out following [splitting-files.md](references/splitting-files.md).
 7. When the skill has a template, follow [writing-templates.md](references/writing-templates.md).
 
