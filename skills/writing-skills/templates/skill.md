@@ -5,17 +5,17 @@ description: Use when [what the user asks for, in their words]. For [case this s
 
 # [Name]
 
-## Hard rules
+## 1. Hard rules
 
-- [rule that holds in every step]
+1. [rule that holds in every step]
 
-## Workflow
+## 2. Workflow
 
 1. [step]
-   - [rule that holds only in this step]
-   - If [condition], go to step [n].
+   1. [rule that holds only in this step]
+   2. If [condition], go to step [n].
 2. [step]
 
-## [Section used by several steps]
+## 3. [Section used by several steps]
 
-- [rule]
+1. [rule]

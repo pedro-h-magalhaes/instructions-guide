@@ -5,163 +5,164 @@ description: Use when the user asks to create, write, name, clean up, simplify, 
 
 # Writing skills
 
-## Hard rules
+## 1. Hard rules
 
-- Never tie a file to the project or the user (their files, folders, context or case), unless the user asks.
+1. Never tie a file to the project or the user (their files, folders, context or case), unless the user asks.
 
-## Workflow
+## 2. Workflow
 
 1. Pick the mode:
-   - A new instruction file, whenever a skill is created: go to step 2.
-   - Existing files, smaller and less tangled, with the same behavior: go to step 4.
-   - Both modes follow [criteria.md](criteria.md).
-2. Draft in a fresh subagent ("Write", 1).
-3. Adjust with the user ("Write", 2). End.
-4. Audit: one subagent per criterion, in parallel ("Refactor", 1).
-5. Merge the reports ("Refactor", 2).
-6. Apply the safe changes in a worktree ("Refactor", 3).
-7. Present behavior changes and conflicts to the user ("Refactor", 4).
-8. Apply the user's answers ("Refactor", 5).
+   1. A new instruction file, whenever a skill is created: go to step 2.
+   2. Existing files, smaller and less tangled, with the same behavior: go to step 4.
+   3. Both modes follow [criteria.md](criteria.md).
+2. Draft in a fresh subagent (8.1).
+3. Adjust with the user (8.2). End.
+4. Audit: one subagent per criterion, in parallel (9.2).
+5. Merge the reports (9.3).
+6. Apply the safe changes in a worktree (9.4).
+7. Present behavior changes and conflicts to the user (9.5).
+8. Apply the user's answers (9.6).
 
-## Naming skills
+## 3. Naming skills
 
-- A gerund, with a keyword the user would say when asking for the skill. Prefer, in order:
-  1. the exact word of the request, or its most direct translation
+1. A gerund, with a keyword the user would say when asking for the skill. Prefer, in order:
+   1. the exact word of the request, or its most direct translation
 
-     > [!NOTE] Example
-     > **User:** I want to translate this document
-     >
-     > **Name:** `translating-documents`
+      > [!NOTE] Example
+      > **User:** I want to translate this document
+      >
+      > **Name:** `translating-documents`
 
-  2. an obvious synonym
+   2. an obvious synonym
 
-     > [!NOTE] Example
-     > **User:** Fix this error
-     >
-     > **Name:** `debugging-code`
+      > [!NOTE] Example
+      > **User:** Fix this error
+      >
+      > **Name:** `debugging-code`
 
-  3. a well-known term for the concept
+   3. a well-known term for the concept
 
-     > [!NOTE] Example
-     > **User:** Look for weak points in my plan before I present it
-     >
-     > **Name:** `red-teaming`
+      > [!NOTE] Example
+      > **User:** Look for weak points in my plan before I present it
+      >
+      > **Name:** `red-teaming`
 
-## Writing skill descriptions
+## 4. Writing skill descriptions
 
-- Put the main use case first.
-- Name the sibling skill for what this one doesn't cover: "For [case], use [skill]."
-- Third person, at most 1,024 characters.
+1. Put the main use case first.
+2. Name the sibling skill for what this one doesn't cover: "For [case], use [skill]."
+3. Third person, at most 1,024 characters.
 
-- Start with "Use when", then the trigger: what the user asks for or the situation, in the words the user would use.
+4. Start with "Use when", then the trigger: what the user asks for or the situation, in the words the user would use.
 
-  > [!NOTE] Example
-  > **User:** Plan a five-day trip to Lisbon for me
-  >
-  > **Description:** `Use when the user asks to plan a trip or a travel itinerary.`
+   > [!NOTE] Example
+   > **User:** Plan a five-day trip to Lisbon for me
+   >
+   > **Description:** `Use when the user asks to plan a trip or a travel itinerary.`
 
-- Include the other verbs that should trigger it (create, edit, review, change).
+5. Include the other verbs that should trigger it (create, edit, review, change).
 
-  > [!NOTE] Example
-  > **Description:** `Use when the user asks to draft a contract, or to edit, review or update one.`
+   > [!NOTE] Example
+   > **Description:** `Use when the user asks to draft a contract, or to edit, review or update one.`
 
-- Include words only this skill has (file types, artifact names), when there are any.
+6. Include words only this skill has (file types, artifact names), when there are any.
 
-  > [!NOTE] Example
-  > **Description:** `Use when the user asks to clean up a spreadsheet, a .csv or .xlsx file, or a pivot table.`
+   > [!NOTE] Example
+   > **Description:** `Use when the user asks to clean up a spreadsheet, a .csv or .xlsx file, or a pivot table.`
 
-- Say only when to use it, never a summary of its workflow.
+7. Say only when to use it, never a summary of its workflow.
 
-  > [!NOTE] Example
-  > **Summary of the workflow:** `Use when cooking: reads the recipe, lists the ingredients, then times each step.`
-  >
-  > **When to use it:** `Use when the user asks for help cooking a recipe.`
+   > [!NOTE] Example
+   > **Summary of the workflow:** `Use when cooking: reads the recipe, lists the ingredients, then times each step.`
+   >
+   > **When to use it:** `Use when the user asks for help cooking a recipe.`
 
-## Writing the hard rules section
+## 5. Writing the hard rules section
 
-- Start the body with a "Hard rules" section, right after the title.
-- A rule goes there only when all hold:
-  1. it holds in every step of the skill;
-  2. breaking it ruins the result or can't be undone;
-  3. the agent would break it without being told.
-- Routing (which mode to use, which file to read) is not a hard rule.
-- With no rule that qualifies, leave the section out.
-- No overview, purpose or "when to use" in the body.
+1. Start the body with a "Hard rules" section, right after the title.
+2. A rule goes there only when all hold:
+   1. it holds in every step of the skill;
+   2. breaking it ruins the result or can't be undone;
+   3. the agent would break it without being told.
+3. Routing (which mode to use, which file to read) is not a hard rule.
+4. With no rule that qualifies, leave the section out.
+5. No overview, purpose or "when to use" in the body.
 
-## Writing the workflow
+## 6. Writing the workflow
 
-- Every skill with a sequence has a "Workflow" section: a numbered list, or a flowchart when it has branches or loops a list shows poorly.
-- Every rule hangs on a step, as a sub-item, or is in "Hard rules".
-- A rule that fits no step means a step is missing or the rule is surplus.
-- Before adding a rule, find its step. If a similar rule is already there, change it instead of adding another.
-- When a rule contradicts the workflow, stop and point out the conflict instead of writing both.
+1. Every skill with a sequence has a "Workflow" section: a numbered list, or a flowchart when it has branches or loops a list shows poorly.
+2. Every rule hangs on a step, as a sub-item, or is in "Hard rules".
+3. A rule that fits no step means a step is missing or the rule is surplus.
+4. Before adding a rule, find its step. If a similar rule is already there, change it instead of adding another.
+5. When a rule contradicts the workflow, stop and point out the conflict instead of writing both.
 
-## Editing rules
+## 7. Editing rules
 
-- To remove an unwanted behavior:
-  1. Delete the text that causes it.
-  2. If that is not enough, rewrite it.
-  3. Only if still needed, add one line, as short as possible.
-- Write rules as bullets or lists. Keep prose only for context the rules need.
-- Keep the source's language and voice.
+1. To remove an unwanted behavior:
+   1. Delete the text that causes it.
+   2. If that is not enough, rewrite it.
+   3. Only if still needed, add one line, as short as possible.
+2. Write rules as lists. Keep prose only for context the rules need.
+3. Number every section and every list item, so each rule can be cited by its number (4.2).
+4. Keep the source's language and voice.
 
-## Write
+## 8. Write
 
-### 1. Draft
+### 8.1 Draft
 
-- Start a fresh subagent that doesn't inherit this conversation. Never write the first draft yourself.
-- Give it:
-  - what the file must do, in the user's words
-  - where to save it
-  - the "Drafter rules" below, copied verbatim
-  - for a skill, the "Naming skills", "Writing skill descriptions", "Writing the hard rules section" and "Writing the workflow" sections, copied verbatim
-  - the path of [criteria.md](criteria.md)
-  - for a skill, the path of [templates/skill.md](templates/skill.md), to fill in
+1. Start a fresh subagent that doesn't inherit this conversation. Never write the first draft yourself.
+2. Give it:
+   1. what the file must do, in the user's words
+   2. where to save it
+   3. the "Drafter rules" below, copied verbatim
+   4. for a skill, the "Naming skills", "Writing skill descriptions", "Writing the hard rules section" and "Writing the workflow" sections, copied verbatim
+   5. the path of [criteria.md](criteria.md)
+   6. for a skill, the path of [templates/skill.md](templates/skill.md), to fill in
 
 Drafter rules:
 
-- The file serves anyone, in any project: it depends on no file, folder or context of the project or the user. Don't read the repository or other skills as models.
-- Research and read the material behind it (book, method, documentation) and use it as the source of the content.
-- For a skill, read first Anthropic's official Agent Skills documentation and authoring best practices.
-- Keep it lean, and follow criteria.md as you write.
-- Examples:
-  - Write an example only when both hold:
-    1. the rule can't be understood without one;
-    2. a mold with placeholders (`[who]`, `[result]`) can't show it.
-  - Every example is generic unless the user asks for a specific one, and never taken from the user's own case. Vary the area between examples.
-  - Put each example in a callout under the rule it illustrates, one line per part, with a blank `>` line between them:
+1. The file serves anyone, in any project: it depends on no file, folder or context of the project or the user. Don't read the repository or other skills as models.
+2. Research and read the material behind it (book, method, documentation) and use it as the source of the content.
+3. For a skill, read first Anthropic's official Agent Skills documentation and authoring best practices.
+4. Keep it lean, and follow criteria.md as you write.
+5. Examples:
+   1. Write an example only when both hold:
+      1. the rule can't be understood without one;
+      2. a mold with placeholders (`[who]`, `[result]`) can't show it.
+   2. Every example is generic unless the user asks for a specific one, and never taken from the user's own case. Vary the area between examples.
+   3. Put each example in a callout under the rule it illustrates, one line per part, with a blank `>` line between them:
 
-    ```
-    > [!NOTE] Example
-    > **[part]:** [content]
-    >
-    > **[part]:** [content]
-    ```
-  - In a section, put the rules without examples together first, then the rules with examples.
-- Reply with the paths of the files created and the sources used.
+      ```
+      > [!NOTE] Example
+      > **[part]:** [content]
+      >
+      > **[part]:** [content]
+      ```
+   4. In a section, put the rules without examples together first, then the rules with examples.
+6. Reply with the paths of the files created and the sources used.
 
-### 2. Adjust
+### 8.2 Adjust
 
-- Make later adjustments in this conversation, without reintroducing dependencies on the project or the user.
-- Before showing the user, check that none is left.
+1. Make later adjustments in this conversation, without reintroducing dependencies on the project or the user.
+2. Before showing the user, check that none is left.
 
-## Refactor
+## 9. Refactor
 
 Copy steps 4 to 8 of the Workflow as a checklist and track progress.
 
-### Scope
+### 9.1 Scope
 
-- Target files: the ones the user names. If none, ask which.
-- Include files the targets reference (templates, reference files, other rules).
+1. Target files: the ones the user names. If none, ask which.
+2. Include files the targets reference (templates, reference files, other rules).
 
-### 1. Audit
+### 9.2 Audit
 
-- Launch one subagent per criterion in [criteria.md](criteria.md), all in parallel.
-- Give each one:
-  - the target file paths
-  - its criterion section from criteria.md, copied verbatim
-  - the report format below
-- Subagents only report. They do not edit.
+1. Launch one subagent per criterion in [criteria.md](criteria.md), all in parallel.
+2. Give each one:
+   1. the target file paths
+   2. its criterion section from criteria.md, copied verbatim
+   3. the report format below
+3. Subagents only report. They do not edit.
 
 Report format:
 
@@ -176,34 +177,34 @@ Report format:
 - [same fields, for doubtful cases]
 ```
 
-### 2. Merge reports
+### 9.3 Merge reports
 
-- Drop findings that point to the same quote more than once; keep the most specific fix.
-- When two fixes touch the same text, combine them into one change.
-- Sort every finding into:
-  - **Safe**: does not change behavior
-  - **Behavior change**: changes what the agent does
-  - **Conflict**: two rules contradict or cannot both hold
-- Every "maybe" goes to Behavior change.
+1. Drop findings that point to the same quote more than once; keep the most specific fix.
+2. When two fixes touch the same text, combine them into one change.
+3. Sort every finding into:
+   1. **Safe**: does not change behavior
+   2. **Behavior change**: changes what the agent does
+   3. **Conflict**: two rules contradict or cannot both hold
+4. Every "maybe" goes to Behavior change.
 
-### 3. Apply safe changes
+### 9.4 Apply safe changes
 
-- Create a git worktree inside `.claude/worktrees/` and edit there.
-- Apply only Safe items.
-- If the target is not in a git repository, copy the files to a scratch folder and edit the copies.
+1. Create a git worktree inside `.claude/worktrees/` and edit there.
+2. Apply only Safe items.
+3. If the target is not in a git repository, copy the files to a scratch folder and edit the copies.
 
-### 4. Present to the user
+### 9.5 Present to the user
 
-- One numbered list with every Behavior change and Conflict. Each item:
-  - the exact quote and location
-  - what changes
-  - your recommendation
-- Ask the user to answer by number.
-- Never resolve a conflict on your own.
-- Also list the Safe changes already applied, briefly, so the user can veto any.
+1. One numbered list with every Behavior change and Conflict. Each item:
+   1. the exact quote and location
+   2. what changes
+   3. your recommendation
+2. Ask the user to answer by number.
+3. Never resolve a conflict on your own.
+4. Also list the Safe changes already applied, briefly, so the user can veto any.
 
-### 5. Apply answers
+### 9.6 Apply answers
 
-- Apply the approved items in the worktree.
-- Add no rule, example or explanation beyond what a fix requires.
-- Show the final diff and the worktree path.
+1. Apply the approved items in the worktree.
+2. Add no rule, example or explanation beyond what a fix requires.
+3. Show the final diff and the worktree path.
