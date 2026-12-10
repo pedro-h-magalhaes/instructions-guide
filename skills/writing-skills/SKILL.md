@@ -54,23 +54,22 @@ description: Use when the user asks to create, write, name, clean up, simplify, 
 3. Include the other verbs that should trigger it (create, edit, review, change).
 4. Include words only this skill has (file types, artifact names), when there are any.
 5. Say only when to use it, never a summary of its workflow.
-6. Name the sibling skill for what this one doesn't cover: "For [case], use [skill]."
-7. Third person, at most 1,024 characters.
+6. Third person, at most 1,024 characters.
 
 > [!NOTE] Example
 > **User:** Plan a five-day trip to Lisbon for me
 >
-> **Description:** `Use when the user asks to plan a trip, or to build, change or review a travel itinerary. For booking flights or hotels, use booking-travel.`
+> **Description:** `Use when the user asks to plan a trip, or to build, change or review a travel itinerary.`
 
 > [!NOTE] Example
 > **User:** Clean up this sales spreadsheet
 >
-> **Description:** `Use when the user asks to clean up a spreadsheet, a .csv or .xlsx file, or to fix or review a pivot table. For charts, use making-charts.`
+> **Description:** `Use when the user asks to clean up a spreadsheet, a .csv or .xlsx file, or to fix or review a pivot table.`
 
 > [!NOTE] Example
 > **User:** Check this rental contract before I sign it
 >
-> **Description:** `Use when the user asks to review a contract, or to draft, edit or update one. For a legal dispute, use preparing-legal-cases.`
+> **Description:** `Use when the user asks to review a contract, or to draft, edit or update one.`
 
 ## 5. Writing the hard rules section
 

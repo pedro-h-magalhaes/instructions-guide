@@ -1,6 +1,6 @@
 ---
 name: [gerund-with-keyword]
-description: Use when [what the user asks for, in their words]. For [case this skill doesn't cover], use [other skill].
+description: Use when [what the user asks for, in their words].
 ---
 
 # [Name]
