@@ -8,6 +8,8 @@ description: Use when the user asks to create, write, name, clean up, simplify, 
 ## 1. Hard rules
 
 1. Never tie a file to the project or the user (their files, folders, context or case), unless the user asks.
+2. Never write the first draft yourself: always a fresh subagent that doesn't inherit this conversation.
+3. Keep the source's language and voice.
 
 ## 2. Workflow
 
@@ -74,10 +76,10 @@ description: Use when the user asks to create, write, name, clean up, simplify, 
 ## 5. Writing the hard rules section
 
 1. Start the body with a "Hard rules" section, right after the title.
-2. A hard rule is something the agent must always do or never do. It goes there only when all hold:
-   1. it holds in every step of the skill;
-   2. breaking it ruins the result or can't be undone;
-   3. the agent would break it without being told.
+2. A hard rule is something the agent must always do or never do, with no exception, whenever its situation comes up. It goes there only when all hold:
+   1. the user wants it, not a behavior you assumed on your own;
+   2. the agent would break it without being told;
+   3. it doesn't forbid something that comes up only because the skill mentions it. Delete the mention instead.
 3. With no rule that qualifies, leave the section out.
 
 ## 6. Writing the workflow
@@ -117,13 +119,12 @@ description: Use when the user asks to create, write, name, clean up, simplify, 
    3. Only if still needed, add one line, as short as possible.
 2. Write rules as lists. Keep prose only for context the rules need.
 3. Number every section and every list item, so each rule can be cited by its number (4.2).
-4. Keep the source's language and voice.
 
 ## 9. Write
 
 ### 9.1 Draft
 
-1. Start a fresh subagent that doesn't inherit this conversation. Never write the first draft yourself.
+1. Start a fresh subagent.
 2. Give it:
    1. what the file must do, in the user's words
    2. where to save it
