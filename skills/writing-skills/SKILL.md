@@ -49,33 +49,28 @@ description: Use when the user asks to create, write, name, clean up, simplify, 
 
 ## 4. Writing skill descriptions
 
-1. Put the main use case first.
-2. Name the sibling skill for what this one doesn't cover: "For [case], use [skill]."
-3. Third person, at most 1,024 characters.
+1. Start with "Use when", then the trigger: what the user asks for or the situation, in the words the user would use.
+2. Put the main use case first.
+3. Include the other verbs that should trigger it (create, edit, review, change).
+4. Include words only this skill has (file types, artifact names), when there are any.
+5. Say only when to use it, never a summary of its workflow.
+6. Name the sibling skill for what this one doesn't cover: "For [case], use [skill]."
+7. Third person, at most 1,024 characters.
 
-4. Start with "Use when", then the trigger: what the user asks for or the situation, in the words the user would use.
+> [!NOTE] Example
+> **User:** Plan a five-day trip to Lisbon for me
+>
+> **Description:** `Use when the user asks to plan a trip, or to build, change or review a travel itinerary. For booking flights or hotels, use booking-travel.`
 
-   > [!NOTE] Example
-   > **User:** Plan a five-day trip to Lisbon for me
-   >
-   > **Description:** `Use when the user asks to plan a trip or a travel itinerary.`
+> [!NOTE] Example
+> **User:** Clean up this sales spreadsheet
+>
+> **Description:** `Use when the user asks to clean up a spreadsheet, a .csv or .xlsx file, or to fix or review a pivot table. For charts, use making-charts.`
 
-5. Include the other verbs that should trigger it (create, edit, review, change).
-
-   > [!NOTE] Example
-   > **Description:** `Use when the user asks to draft a contract, or to edit, review or update one.`
-
-6. Include words only this skill has (file types, artifact names), when there are any.
-
-   > [!NOTE] Example
-   > **Description:** `Use when the user asks to clean up a spreadsheet, a .csv or .xlsx file, or a pivot table.`
-
-7. Say only when to use it, never a summary of its workflow.
-
-   > [!NOTE] Example
-   > **Summary of the workflow:** `Use when cooking: reads the recipe, lists the ingredients, then times each step.`
-   >
-   > **When to use it:** `Use when the user asks for help cooking a recipe.`
+> [!NOTE] Example
+> **User:** Check this rental contract before I sign it
+>
+> **Description:** `Use when the user asks to review a contract, or to draft, edit or update one. For a legal dispute, use preparing-legal-cases.`
 
 ## 5. Writing the hard rules section
 
@@ -128,7 +123,7 @@ Drafter rules:
       1. the rule can't be understood without one;
       2. a mold with placeholders (`[who]`, `[result]`) can't show it.
    2. Every example is generic unless the user asks for a specific one, and never taken from the user's own case. Vary the area between examples.
-   3. Put each example in a callout under the rule it illustrates, one line per part, with a blank `>` line between them:
+   3. Put each example in a callout, one line per part, with a blank `>` line between them:
 
       ```
       > [!NOTE] Example
@@ -136,7 +131,9 @@ Drafter rules:
       >
       > **[part]:** [content]
       ```
-   4. In a section, put the rules without examples together first, then the rules with examples.
+   4. Place examples:
+      1. When one example can show several rules of a section, put one set of examples after all the section's rules.
+      2. Otherwise, put each example under the rule it illustrates, with the rules without examples together first.
 6. Reply with the paths of the files created and the sources used.
 
 ### 8.2 Adjust
