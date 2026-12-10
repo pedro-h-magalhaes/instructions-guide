@@ -9,11 +9,19 @@ description: Use when the user asks to create, write, name, clean up, simplify, 
 
 - Never tie a file to the project or the user (their files, folders, context or case), unless the user asks.
 
-## Modes
+## Workflow
 
-- **Write**: a new instruction file. Use it whenever a skill is created.
-- **Refactor**: existing files, smaller and less tangled, with the same behavior.
-- Both follow [criteria.md](criteria.md).
+1. Pick the mode:
+   - A new instruction file, whenever a skill is created: go to step 2.
+   - Existing files, smaller and less tangled, with the same behavior: go to step 4.
+   - Both modes follow [criteria.md](criteria.md).
+2. Draft in a fresh subagent ("Write", 1).
+3. Adjust with the user ("Write", 2). End.
+4. Audit: one subagent per criterion, in parallel ("Refactor", 1).
+5. Merge the reports ("Refactor", 2).
+6. Apply the safe changes in a worktree ("Refactor", 3).
+7. Present behavior changes and conflicts to the user ("Refactor", 4).
+8. Apply the user's answers ("Refactor", 5).
 
 ## Naming skills
 
@@ -118,15 +126,7 @@ Drafter rules:
 
 ## Refactor
 
-Copy this checklist and track progress:
-
-```
-- [ ] 1. Audit: one subagent per criterion, in parallel
-- [ ] 2. Merge reports
-- [ ] 3. Apply safe changes in a worktree
-- [ ] 4. Present behavior changes and conflicts to the user
-- [ ] 5. Apply the user's answers
-```
+Copy steps 4 to 8 of the Workflow as a checklist and track progress.
 
 ### Scope
 
