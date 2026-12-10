@@ -92,6 +92,12 @@ Each section is the full brief for one audit subagent. When writing, every draft
 - Fix: move rules that hold for the whole file to "Hard rules" at the top; move single-step rules into their step.
 - Changes behavior: no, unless the move changes the rule's scope.
 
+## Rules without a step
+
+- Flag: a rule that hangs on no workflow step and is not a hard rule.
+- Fix: add the missing step and hang the rule on it, or delete the rule.
+- Changes behavior: yes when the rule is deleted or a step is added.
+
 ## File splitting
 
 - Flag: content used only at certain moments (one branch, one step, one output type).

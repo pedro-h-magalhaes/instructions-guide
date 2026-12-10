@@ -13,6 +13,7 @@ description: Use when [what the user asks for, in their words]. For [case this s
 
 1. [step]
    - [rule that holds only in this step]
+   - If [condition], go to step [n].
 2. [step]
 
 ## [Section used by several steps]

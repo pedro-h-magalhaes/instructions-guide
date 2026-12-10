@@ -56,10 +56,17 @@ description: Use when the user asks to create, write, name, clean up, simplify, 
   1. it holds in every step of the skill;
   2. breaking it ruins the result or can't be undone;
   3. the agent would break it without being told.
-- Every other rule goes in the step it governs.
 - Routing (which mode to use, which file to read) is not a hard rule.
 - With no rule that qualifies, leave the section out.
 - No overview, purpose or "when to use" in the body.
+
+## Writing the workflow
+
+- Every skill with a sequence has a "Workflow" section: a numbered list, or a flowchart when it has branches or loops a list shows poorly.
+- Every rule hangs on a step, as a sub-item, or is in "Hard rules".
+- A rule that fits no step means a step is missing or the rule is surplus.
+- Before adding a rule, find its step. If a similar rule is already there, change it instead of adding another.
+- When a rule contradicts the workflow, stop and point out the conflict instead of writing both.
 
 ## Editing rules
 
@@ -79,7 +86,7 @@ description: Use when the user asks to create, write, name, clean up, simplify, 
   - what the file must do, in the user's words
   - where to save it
   - the "Drafter rules" below, copied verbatim
-  - for a skill, the "Naming skills", "Writing skill descriptions" and "Writing the hard rules section" sections, copied verbatim
+  - for a skill, the "Naming skills", "Writing skill descriptions", "Writing the hard rules section" and "Writing the workflow" sections, copied verbatim
   - the path of [criteria.md](criteria.md)
   - for a skill, the path of [templates/skill.md](templates/skill.md), to fill in
 
