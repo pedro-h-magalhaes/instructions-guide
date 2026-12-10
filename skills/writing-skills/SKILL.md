@@ -5,20 +5,12 @@ description: Use when the user asks to create, write, name, clean up, simplify, 
 
 # Writing skills
 
-## Hard rules
-
-- To remove an unwanted behavior:
-  1. Delete the text that causes it.
-  2. If that is not enough, rewrite it.
-  3. Only if still needed, add one line, as short as possible.
-- Write rules as bullets or lists. Keep prose only for context the rules need.
-- Keep the source's language and voice.
-- Follow [criteria.md](criteria.md).
-
 Two modes:
 
 - **Write**: a new instruction file. Use it whenever a skill is created.
 - **Refactor**: existing files, smaller and less tangled, with the same behavior.
+
+Both follow [criteria.md](criteria.md).
 
 ## Naming skills
 
@@ -44,6 +36,36 @@ Two modes:
      >
      > **Name:** `red-teaming`
 
+## Writing skill descriptions
+
+- Start with "Use when", then the trigger: what the user asks for or the situation, in the words the user would use.
+- Put the main use case first.
+- Include the other verbs that should trigger it (create, edit, review, change).
+- Include words only this skill has (file types, artifact names), when there are any.
+- Say only when to use it, never a summary of its workflow.
+- Name the sibling skill for what this one doesn't cover: "For [case], use [skill]."
+- Third person, at most 1,024 characters.
+
+## Writing the hard rules section
+
+- Start the body with a "Hard rules" section, right after the title.
+- A rule goes there only when all hold:
+  1. it holds in every step of the skill;
+  2. breaking it ruins the result or can't be undone;
+  3. the agent would break it without being told.
+- Every other rule goes in the step it governs.
+- With no rule that qualifies, leave the section out.
+- No overview, purpose or "when to use" in the body.
+
+## Editing rules
+
+- To remove an unwanted behavior:
+  1. Delete the text that causes it.
+  2. If that is not enough, rewrite it.
+  3. Only if still needed, add one line, as short as possible.
+- Write rules as bullets or lists. Keep prose only for context the rules need.
+- Keep the source's language and voice.
+
 ## Write
 
 ### 1. Draft
@@ -53,7 +75,7 @@ Two modes:
   - what the file must do, in the user's words
   - where to save it
   - the "Drafter rules" below, copied verbatim
-  - for a skill, the "Naming skills" section, copied verbatim
+  - for a skill, the "Naming skills", "Writing skill descriptions" and "Writing the hard rules section" sections, copied verbatim
   - the path of [criteria.md](criteria.md)
 
 Drafter rules:
@@ -62,7 +84,6 @@ Drafter rules:
 - Research and read the material behind it (book, method, documentation) and use it as the source of the content.
 - For a skill, read first Anthropic's official Agent Skills documentation and authoring best practices.
 - Keep it lean, and follow criteria.md as you write.
-- Start the body with a "Hard rules" section: only the rules that hold for the whole skill. Every other rule goes in the step it governs. No overview, purpose or "when to use" in the body.
 - Examples:
   - Write an example only when both hold:
     1. the rule can't be understood without one;
