@@ -49,6 +49,10 @@ description: Use when the user asks to create, write, name, clean up, simplify, 
 
 ## Writing skill descriptions
 
+- Put the main use case first.
+- Name the sibling skill for what this one doesn't cover: "For [case], use [skill]."
+- Third person, at most 1,024 characters.
+
 - Start with "Use when", then the trigger: what the user asks for or the situation, in the words the user would use.
 
   > [!NOTE] Example
@@ -56,7 +60,6 @@ description: Use when the user asks to create, write, name, clean up, simplify, 
   >
   > **Description:** `Use when the user asks to plan a trip or a travel itinerary.`
 
-- Put the main use case first.
 - Include the other verbs that should trigger it (create, edit, review, change).
 
   > [!NOTE] Example
@@ -73,9 +76,6 @@ description: Use when the user asks to create, write, name, clean up, simplify, 
   > **Summary of the workflow:** `Use when cooking: reads the recipe, lists the ingredients, then times each step.`
   >
   > **When to use it:** `Use when the user asks for help cooking a recipe.`
-
-- Name the sibling skill for what this one doesn't cover: "For [case], use [skill]."
-- Third person, at most 1,024 characters.
 
 ## Writing the hard rules section
 
