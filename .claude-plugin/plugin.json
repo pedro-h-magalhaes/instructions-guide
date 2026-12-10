@@ -1,0 +1,8 @@
+{
+  "name": "instructions-guide",
+  "description": "Helps write and refactor agent instructions: skills, CLAUDE.md, rules, subagent prompts and templates the agent fills in. Drafts new ones with no ties to your project, and cleans up existing ones without changing what they do.",
+  "author": {
+    "name": "pedro-h-magalhaes"
+  },
+  "license": "MIT"
+}

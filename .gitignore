@@ -1,0 +1,25 @@
+# macOS
+.DS_Store
+
+# Editors
+.vscode/
+.idea/
+.cursor/
+*.swp
+
+# Claude Code local files
+.claude/settings.local.json
+CLAUDE.local.md
+
+# Secrets and logs
+.env
+.env.*
+*.log
+
+
+# Eval run outputs
+evals/results/
+__pycache__/
+
+# Worktrees
+.claude/worktrees/
