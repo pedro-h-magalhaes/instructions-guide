@@ -16,12 +16,12 @@ description: Use when the user asks to create, write, name, edit, change, clean 
    > Except: examples, and words with no good English translation. They stay in the language the user asks for.
 
 3. Always write what to do and the information needed to do it, never why.
+4. Always follow the criteria in this file (sections 3 to 7) in every skill.
 
 ## 2. Workflow
 
 1. Follow the workflow below.
-2. Follow the criteria in every path.
-3. Give every skill the structure of [templates/general-skill-template.md](templates/general-skill-template.md).
+2. Give every skill the structure of [templates/general-skill-template.md](templates/general-skill-template.md).
 
 ```mermaid
 flowchart TD
