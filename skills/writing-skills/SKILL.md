@@ -17,7 +17,7 @@ description: Use when the user asks to create, write, name, edit, change, clean 
 
 3. Always write what to do and the information needed to do it, never why.
 4. Always follow the criteria in this file (sections 3 to 7) in every skill.
-5. Never write a hard rule the user has not confirmed.
+5. Never create, edit or remove a skill's hard rule without confirming with the user.
 
 ## 2. Workflow
 
