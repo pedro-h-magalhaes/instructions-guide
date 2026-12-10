@@ -17,6 +17,7 @@ description: Use when the user asks to create, write, name, edit, change, clean 
 
 3. Always write what to do and the information needed to do it, never why.
 4. Always follow the criteria in this file (sections 3 to 7) in every skill.
+5. Never write a hard rule the user has not confirmed.
 
 ## 2. Workflow
 
@@ -28,7 +29,7 @@ flowchart TD
   S(["Skill is called"]) --> A{"Create, edit or refactor a skill?"}
   A -->|Create| C0["Write the name and the description (creating.md 1)"]
   C0 --> C1["Confirm both with the user (creating.md 1)"]
-  C1 --> C2["Confirm the hard rules with the user (creating.md 2)"]
+  C1 --> C2["Propose the hard rules to the user (creating.md 2)"]
   C2 --> C3["Write the rules (creating.md 3)"]
   A -->|Edit| E1["Check the parts the edit touches against the criteria (editing.md 1.1)"]
   E1 --> E2["Tell the user where they break them (editing.md 1.2)"]
@@ -108,8 +109,7 @@ flowchart TD
    2. the agent would break it without being told;
    3. it doesn't forbid something that comes up only because the skill mentions it. Delete the mention instead.
 3. Start every hard rule with "Always" or "Never".
-4. Confirm every hard rule with the user before writing the skill.
-5. With no rule that qualifies, leave the section out.
+4. With no rule that qualifies, leave the section out.
 
 ## 6. Workflow criteria
 

@@ -7,7 +7,7 @@
 
 ## 2. Setting hard rules
 
-1. Propose the hard rules and confirm them with the user.
+1. Propose the hard rules to the user.
 
 ## 3. Rules
 
