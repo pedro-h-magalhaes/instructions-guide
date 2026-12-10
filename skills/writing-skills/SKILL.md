@@ -137,6 +137,7 @@ Drafter rules:
     >
     > **[part]:** [content]
     ```
+  - In a section, put the rules without examples together first, then the rules with examples.
 - Reply with the paths of the files created and the sources used.
 
 ### 2. Adjust
