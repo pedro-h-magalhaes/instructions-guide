@@ -7,8 +7,8 @@ description: Use when the user asks to create, write, name, clean up, simplify, 
 
 ## 1. Hard rules
 
-1. Never tie a file to the project or the user (their files, folders, context or case), unless the user asks.
-2. Write every file in English. Only examples, and words with no good English translation, stay in the language the user asks for.
+1. Never tie a skill to the project or the user (their files, folders, context or case), unless the user asks.
+2. Write every skill in English. Only examples, and words with no good English translation, stay in the language the user asks for.
 
 ## 2. Workflow
 
