@@ -1,6 +1,6 @@
 ---
 name: writing-skills
-description: Use when the user asks to create, write, name, clean up, simplify, shorten, refactor, deduplicate or untangle a skill or another agent instruction file (CLAUDE.md, rules, a subagent prompt, a template the agent fills in).
+description: Use when the user asks to create, write, name, edit, change, clean up, simplify, shorten, refactor, deduplicate or untangle a skill or another agent instruction file (CLAUDE.md, rules, a subagent prompt, a template the agent fills in).
 ---
 
 # Writing skills
@@ -12,16 +12,20 @@ description: Use when the user asks to create, write, name, clean up, simplify, 
 
 ## 2. Workflow
 
-1. Pick the mode:
-   1. A new instruction file, whenever a skill is created: go to step 2.
-   2. Existing files, smaller and less tangled, with the same behavior: go to step 3.
-   3. Both modes follow [criteria.md](criteria.md).
-2. Write the file (9). End.
-3. Audit: one subagent per criterion, in parallel (10.2).
-4. Merge the reports (10.3).
-5. Apply the safe changes in a worktree (10.4).
-6. Present behavior changes and conflicts to the user (10.5).
-7. Apply the user's answers (10.6).
+All paths follow [criteria.md](criteria.md).
+
+```mermaid
+flowchart TD
+  A{"Create, edit or refactor a skill?"}
+  A -->|Create| C1["Confirm the name with the user (9.1)"]
+  C1 --> C2["Confirm the hard rules with the user (9.2)"]
+  C2 --> C3["Write the rules following the criteria (9.3)"]
+  A -->|Edit| E1["Check the skill against the criteria (10.1)"]
+  E1 --> E2["Tell the user where it breaks them (10.2)"]
+  E2 --> E3["Make the edit without duplicate or conflicting rules (10.3)"]
+  A -->|Refactor| R1["Check the skill against the criteria (11.2 to 11.4)"]
+  R1 --> R2["Settle duplicate and conflicting rules with the user (11.5, 11.6)"]
+```
 
 ## 3. Naming skills
 
@@ -86,8 +90,6 @@ description: Use when the user asks to create, write, name, clean up, simplify, 
 1. Every skill with a sequence has a "Workflow" section: a numbered list, or a flowchart when it has branches or loops a list shows poorly.
 2. Every rule hangs on a step, as a sub-item, or is in "Hard rules".
 3. A rule that fits no step means a step is missing or the rule is surplus.
-4. Before adding a rule, find its step. If a similar rule is already there, change it instead of adding another.
-5. When a rule contradicts the workflow, stop and point out the conflict instead of writing both.
 
 ## 7. Writing examples
 
@@ -118,27 +120,52 @@ description: Use when the user asks to create, write, name, clean up, simplify, 
    3. Only if still needed, add one line, as short as possible.
 2. Write rules as lists. Keep prose only for context the rules need.
 3. Number every section and every list item, so each rule can be cited by its number (4.2).
+4. Before adding a rule, find its step. If a similar rule is already there, change it instead of adding another.
+5. When a rule contradicts another or the workflow, stop and point out the conflict instead of writing both.
 
-## 9. Write
+## 9. Create
 
-1. Research and read the material behind the file (book, method, documentation) and use it as the source of the content.
-2. For a skill, read first Anthropic's official Agent Skills documentation and authoring best practices.
+### 9.1 Name
+
+1. Propose a name following "Naming skills" and confirm it with the user.
+
+### 9.2 Hard rules
+
+1. Propose the hard rules following "Writing the hard rules section" and confirm them with the user.
+
+### 9.3 Rules
+
+1. Research and read the material behind the skill (book, method, documentation) and use it as the source of the content.
+2. Read first Anthropic's official Agent Skills documentation and authoring best practices.
 3. Don't use the repository or other skills as models.
-4. Follow "Writing examples" and, for a skill, "Naming skills", "Writing skill descriptions", "Writing the hard rules section" and "Writing the workflow".
-5. For a skill, fill in [templates/skill.md](templates/skill.md).
-6. Keep it lean, following [criteria.md](criteria.md).
-7. Before showing the user, check that no dependency on the project or the user is left.
+4. Fill in [templates/skill.md](templates/skill.md), following "Writing skill descriptions", "Writing the workflow", "Writing examples" and "Editing rules".
+5. Keep it lean, following [criteria.md](criteria.md).
+6. Before showing the user, check that no dependency on the project or the user is left.
 
-## 10. Refactor
+## 10. Edit
 
-Copy steps 3 to 7 of the Workflow as a checklist and track progress.
+### 10.1 Check
 
-### 10.1 Scope
+1. Check the parts of the skill the edit touches against [criteria.md](criteria.md).
+
+### 10.2 Report
+
+1. Tell the user where those parts break the criteria, before editing.
+
+### 10.3 Edit
+
+1. Make the edit following "Editing rules".
+
+## 11. Refactor
+
+Track progress with a checklist of 11.2 to 11.6.
+
+### 11.1 Scope
 
 1. Target files: the ones the user names. If none, ask which.
 2. Include files the targets reference (templates, reference files, other rules).
 
-### 10.2 Audit
+### 11.2 Audit
 
 1. Launch one subagent per criterion in [criteria.md](criteria.md), all in parallel.
 2. Give each one:
@@ -160,7 +187,7 @@ Report format:
 - [same fields, for doubtful cases]
 ```
 
-### 10.3 Merge reports
+### 11.3 Merge reports
 
 1. Drop findings that point to the same quote more than once; keep the most specific fix.
 2. When two fixes touch the same text, combine them into one change.
@@ -170,13 +197,13 @@ Report format:
    3. **Conflict**: two rules contradict or cannot both hold
 4. Every "maybe" goes to Behavior change.
 
-### 10.4 Apply safe changes
+### 11.4 Apply safe changes
 
 1. Create a git worktree inside `.claude/worktrees/` and edit there.
 2. Apply only Safe items.
 3. If the target is not in a git repository, copy the files to a scratch folder and edit the copies.
 
-### 10.5 Present to the user
+### 11.5 Present to the user
 
 1. One numbered list with every Behavior change and Conflict. Each item:
    1. the exact quote and location
@@ -186,7 +213,7 @@ Report format:
 3. Never resolve a conflict on your own.
 4. Also list the Safe changes already applied, briefly, so the user can veto any.
 
-### 10.6 Apply answers
+### 11.6 Apply answers
 
 1. Apply the approved items in the worktree.
 2. Add no rule, example or explanation beyond what a fix requires.
