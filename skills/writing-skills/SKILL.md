@@ -5,12 +5,15 @@ description: Use when the user asks to create, write, name, clean up, simplify, 
 
 # Writing skills
 
+## Hard rules
+
+- Every file follows [criteria.md](criteria.md).
+- Never tie a file to the project or the user (their files, folders, context or case), unless the user asks.
+
 Two modes:
 
 - **Write**: a new instruction file. Use it whenever a skill is created.
 - **Refactor**: existing files, smaller and less tangled, with the same behavior.
-
-Both follow [criteria.md](criteria.md).
 
 ## Naming skills
 
