@@ -19,7 +19,7 @@ description: Use when the user asks to create, write, name, edit, change, clean 
 
 ## 2. Workflow
 
-All paths follow the criteria.
+All paths follow the criteria, and every skill has the structure of [templates/skill.md](templates/skill.md).
 
 ```mermaid
 flowchart TD
