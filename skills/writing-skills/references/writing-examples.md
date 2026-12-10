@@ -17,4 +17,4 @@
    ```
 7. Place examples:
    1. When one example can show several rules of a section, put one set of examples after all the section's rules.
-   2. Otherwise, put each example under the rule it illustrates, with the rules without examples together first.
+   2. Otherwise, put each example under the rule it illustrates, after its exception, with the rules without examples together first.

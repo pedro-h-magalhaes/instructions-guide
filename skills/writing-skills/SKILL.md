@@ -8,9 +8,13 @@ description: Use when the user asks to create, write, name, edit, change, clean 
 ## 1. Hard rules
 
 1. Never tie a skill to the project or the user (their files, folders, context or case).
-   1. Except when the user asks.
+
+   > Except: when the user asks.
+
 2. Write every skill file in English.
-   1. Except examples, and words with no good English translation: they stay in the language the user asks for.
+
+   > Except: examples, and words with no good English translation. They stay in the language the user asks for.
+
 3. Write what to do and the information needed to do it, never why.
 
 ## 2. Workflow
@@ -114,20 +118,26 @@ flowchart TD
 
 ### 7.1 Format
 
-1. Write rules as lists. Keep prose only for information the rules need.
+1. Write rules as lists.
+
+   > Except: prose for information the rules need.
+
 2. Number every section and every list item, so each rule can be cited by its number (4.2).
 3. One rule per item. Mentally delete one part:
    1. If the rest still makes sense alone, they are two rules: split them into sibling items.
    2. If the rest loses meaning, the part depends on it: make it a sub-item, with the condition in the parent.
 4. Keep each rule to one direct sentence.
-5. Write each exception as a sub-item of its rule, in this mold:
+5. Start each rule with a verb in the imperative.
+6. Write each exception under its rule, in this mold:
 
    ```
-   [rule]
-      Except [case].
+   1. [rule]
+
+      > Except: [case]
    ```
-6. When a part is used only at certain moments, split it out following [splitting-files.md](references/splitting-files.md).
-7. When the skill has a template, follow [writing-templates.md](references/writing-templates.md).
+
+7. When a part is used only at certain moments, split it out following [splitting-files.md](references/splitting-files.md).
+8. When the skill has a template, follow [writing-templates.md](references/writing-templates.md).
 
 ### 7.2 Content
 
