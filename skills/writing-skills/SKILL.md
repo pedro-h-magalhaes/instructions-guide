@@ -15,13 +15,13 @@ description: Use when the user asks to create, write, name, clean up, simplify, 
    1. A new instruction file, whenever a skill is created: go to step 2.
    2. Existing files, smaller and less tangled, with the same behavior: go to step 4.
    3. Both modes follow [criteria.md](criteria.md).
-2. Draft in a fresh subagent (8.1).
-3. Adjust with the user (8.2). End.
-4. Audit: one subagent per criterion, in parallel (9.2).
-5. Merge the reports (9.3).
-6. Apply the safe changes in a worktree (9.4).
-7. Present behavior changes and conflicts to the user (9.5).
-8. Apply the user's answers (9.6).
+2. Draft in a fresh subagent (9.1).
+3. Adjust with the user (9.2). End.
+4. Audit: one subagent per criterion, in parallel (10.2).
+5. Merge the reports (10.3).
+6. Apply the safe changes in a worktree (10.4).
+7. Present behavior changes and conflicts to the user (10.5).
+8. Apply the user's answers (10.6).
 
 ## 3. Naming skills
 
@@ -89,7 +89,28 @@ description: Use when the user asks to create, write, name, clean up, simplify, 
 4. Before adding a rule, find its step. If a similar rule is already there, change it instead of adding another.
 5. When a rule contradicts the workflow, stop and point out the conflict instead of writing both.
 
-## 7. Editing rules
+## 7. Writing examples
+
+1. Write an example only when both hold:
+   1. the rule can't be understood without one;
+   2. a mold with placeholders (`[who]`, `[result]`) can't show it.
+2. Every behavior an example shows is also written in a rule.
+3. Every example is generic unless the user asks for a specific one, and never taken from the user's own case.
+4. Between examples, vary everything that isn't the rule: area, length, structure.
+5. Never write a wrong example. State what to avoid as a rule.
+6. Put each example in a callout, one line per part, with a blank `>` line between them:
+
+   ```
+   > [!NOTE] Example
+   > **[part]:** [content]
+   >
+   > **[part]:** [content]
+   ```
+7. Place examples:
+   1. When one example can show several rules of a section, put one set of examples after all the section's rules.
+   2. Otherwise, put each example under the rule it illustrates, with the rules without examples together first.
+
+## 8. Editing rules
 
 1. To remove an unwanted behavior:
    1. Delete the text that causes it.
@@ -99,18 +120,19 @@ description: Use when the user asks to create, write, name, clean up, simplify, 
 3. Number every section and every list item, so each rule can be cited by its number (4.2).
 4. Keep the source's language and voice.
 
-## 8. Write
+## 9. Write
 
-### 8.1 Draft
+### 9.1 Draft
 
 1. Start a fresh subagent that doesn't inherit this conversation. Never write the first draft yourself.
 2. Give it:
    1. what the file must do, in the user's words
    2. where to save it
    3. the "Drafter rules" below, copied verbatim
-   4. for a skill, the "Naming skills", "Writing skill descriptions", "Writing the hard rules section" and "Writing the workflow" sections, copied verbatim
-   5. the path of [criteria.md](criteria.md)
-   6. for a skill, the path of [templates/skill.md](templates/skill.md), to fill in
+   4. the "Writing examples" section, copied verbatim
+   5. for a skill, the "Naming skills", "Writing skill descriptions", "Writing the hard rules section" and "Writing the workflow" sections, copied verbatim
+   6. the path of [criteria.md](criteria.md)
+   7. for a skill, the path of [templates/skill.md](templates/skill.md), to fill in
 
 Drafter rules:
 
@@ -118,39 +140,23 @@ Drafter rules:
 2. Research and read the material behind it (book, method, documentation) and use it as the source of the content.
 3. For a skill, read first Anthropic's official Agent Skills documentation and authoring best practices.
 4. Keep it lean, and follow criteria.md as you write.
-5. Examples:
-   1. Write an example only when both hold:
-      1. the rule can't be understood without one;
-      2. a mold with placeholders (`[who]`, `[result]`) can't show it.
-   2. Every example is generic unless the user asks for a specific one, and never taken from the user's own case. Vary the area between examples.
-   3. Put each example in a callout, one line per part, with a blank `>` line between them:
+5. Reply with the paths of the files created and the sources used.
 
-      ```
-      > [!NOTE] Example
-      > **[part]:** [content]
-      >
-      > **[part]:** [content]
-      ```
-   4. Place examples:
-      1. When one example can show several rules of a section, put one set of examples after all the section's rules.
-      2. Otherwise, put each example under the rule it illustrates, with the rules without examples together first.
-6. Reply with the paths of the files created and the sources used.
-
-### 8.2 Adjust
+### 9.2 Adjust
 
 1. Make later adjustments in this conversation, without reintroducing dependencies on the project or the user.
 2. Before showing the user, check that none is left.
 
-## 9. Refactor
+## 10. Refactor
 
 Copy steps 4 to 8 of the Workflow as a checklist and track progress.
 
-### 9.1 Scope
+### 10.1 Scope
 
 1. Target files: the ones the user names. If none, ask which.
 2. Include files the targets reference (templates, reference files, other rules).
 
-### 9.2 Audit
+### 10.2 Audit
 
 1. Launch one subagent per criterion in [criteria.md](criteria.md), all in parallel.
 2. Give each one:
@@ -172,7 +178,7 @@ Report format:
 - [same fields, for doubtful cases]
 ```
 
-### 9.3 Merge reports
+### 10.3 Merge reports
 
 1. Drop findings that point to the same quote more than once; keep the most specific fix.
 2. When two fixes touch the same text, combine them into one change.
@@ -182,13 +188,13 @@ Report format:
    3. **Conflict**: two rules contradict or cannot both hold
 4. Every "maybe" goes to Behavior change.
 
-### 9.4 Apply safe changes
+### 10.4 Apply safe changes
 
 1. Create a git worktree inside `.claude/worktrees/` and edit there.
 2. Apply only Safe items.
 3. If the target is not in a git repository, copy the files to a scratch folder and edit the copies.
 
-### 9.5 Present to the user
+### 10.5 Present to the user
 
 1. One numbered list with every Behavior change and Conflict. Each item:
    1. the exact quote and location
@@ -198,7 +204,7 @@ Report format:
 3. Never resolve a conflict on your own.
 4. Also list the Safe changes already applied, briefly, so the user can veto any.
 
-### 9.6 Apply answers
+### 10.6 Apply answers
 
 1. Apply the approved items in the worktree.
 2. Add no rule, example or explanation beyond what a fix requires.
