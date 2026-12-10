@@ -11,11 +11,11 @@ description: Use when the user asks to create, write, name, edit, change, clean 
 
    > Except: when the user asks.
 
-2. Write every skill file in English.
+2. Always write every skill file in English.
 
    > Except: examples, and words with no good English translation. They stay in the language the user asks for.
 
-3. Write what to do and the information needed to do it, never why.
+3. Always write what to do and the information needed to do it, never why.
 
 ## 2. Workflow
 
@@ -103,8 +103,9 @@ flowchart TD
    1. it holds in the whole skill, not in one step;
    2. the agent would break it without being told;
    3. it doesn't forbid something that comes up only because the skill mentions it. Delete the mention instead.
-3. Confirm every hard rule with the user before writing the skill.
-4. With no rule that qualifies, leave the section out.
+3. Start every hard rule with "Always" or "Never".
+4. Confirm every hard rule with the user before writing the skill.
+5. With no rule that qualifies, leave the section out.
 
 ### 3.4 Writing the workflow
 

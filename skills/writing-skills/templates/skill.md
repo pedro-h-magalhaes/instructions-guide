@@ -7,7 +7,7 @@ description: Use when [what the user asks for, in their words].
 
 ## 1. Hard rules
 
-1. [rule that holds in every step]
+1. [Always | Never] [rule that holds in every step]
 
 ## 2. Workflow
 
