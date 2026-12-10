@@ -5,7 +5,7 @@
 1. Write a name and a description.
 2. Confirm both with the user.
 
-## 2. Hard rules
+## 2. Setting hard rules
 
 1. Propose the hard rules and confirm them with the user.
 
