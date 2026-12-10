@@ -17,7 +17,8 @@ All paths follow [criteria.md](criteria.md).
 ```mermaid
 flowchart TD
   A{"Create, edit or refactor a skill?"}
-  A -->|Create| C1["Confirm the name with the user (9.1)"]
+  A -->|Create| C0["Write the name and the description (9.1)"]
+  C0 --> C1["Confirm both with the user (9.1)"]
   C1 --> C2["Confirm the hard rules with the user (9.2)"]
   C2 --> C3["Write the rules following the criteria (9.3)"]
   A -->|Edit| E1["Check the skill against the criteria (10.1)"]
@@ -125,9 +126,10 @@ flowchart TD
 
 ## 9. Create
 
-### 9.1 Name
+### 9.1 Name and description
 
-1. Propose a name following "Naming skills" and confirm it with the user.
+1. Write a name following "Naming skills" and a description following "Writing skill descriptions".
+2. Confirm both with the user.
 
 ### 9.2 Hard rules
 
@@ -138,7 +140,7 @@ flowchart TD
 1. Research and read the material behind the skill (book, method, documentation) and use it as the source of the content.
 2. Read first Anthropic's official Agent Skills documentation and authoring best practices.
 3. Don't use the repository or other skills as models.
-4. Fill in [templates/skill.md](templates/skill.md), following "Writing skill descriptions", "Writing the workflow", "Writing examples" and "Editing rules".
+4. Fill in [templates/skill.md](templates/skill.md), following "Writing the workflow", "Writing examples" and "Editing rules".
 5. Keep it lean, following [criteria.md](criteria.md).
 6. Before showing the user, check that no dependency on the project or the user is left.
 
