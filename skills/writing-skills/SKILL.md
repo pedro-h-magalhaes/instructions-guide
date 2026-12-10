@@ -50,10 +50,30 @@ description: Use when the user asks to create, write, name, clean up, simplify, 
 ## Writing skill descriptions
 
 - Start with "Use when", then the trigger: what the user asks for or the situation, in the words the user would use.
+
+  > [!NOTE] Example
+  > **User:** Plan a five-day trip to Lisbon for me
+  >
+  > **Description:** `Use when the user asks to plan a trip or a travel itinerary.`
+
 - Put the main use case first.
 - Include the other verbs that should trigger it (create, edit, review, change).
+
+  > [!NOTE] Example
+  > **Description:** `Use when the user asks to draft a contract, or to edit, review or update one.`
+
 - Include words only this skill has (file types, artifact names), when there are any.
+
+  > [!NOTE] Example
+  > **Description:** `Use when the user asks to clean up a spreadsheet, a .csv or .xlsx file, or a pivot table.`
+
 - Say only when to use it, never a summary of its workflow.
+
+  > [!NOTE] Example
+  > **Summary of the workflow:** `Use when cooking: reads the recipe, lists the ingredients, then times each step.`
+  >
+  > **When to use it:** `Use when the user asks for help cooking a recipe.`
+
 - Name the sibling skill for what this one doesn't cover: "For [case], use [skill]."
 - Third person, at most 1,024 characters.
 
