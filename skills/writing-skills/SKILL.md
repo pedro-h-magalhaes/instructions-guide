@@ -19,7 +19,7 @@ description: Use when the user asks to create, write, name, edit, change, clean 
 
 ## 2. Workflow
 
-All paths follow sections 3 to 7.
+All paths follow the criteria.
 
 ```mermaid
 flowchart TD
