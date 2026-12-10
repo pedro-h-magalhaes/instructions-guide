@@ -87,9 +87,9 @@ Each section is the full brief for one audit subagent. When writing, every draft
 ## Misplaced rules
 
 - Flag:
-  - general rules scattered across steps instead of gathered in one general section
-  - rules that apply to a single step sitting in the general section
-- Fix: move general rules to one general section; move single-step rules into their step.
+  - rules that hold for the whole file scattered across steps instead of gathered in "Hard rules" at the top
+  - rules that apply to a single step sitting in "Hard rules"
+- Fix: move rules that hold for the whole file to "Hard rules" at the top; move single-step rules into their step.
 - Changes behavior: no, unless the move changes the rule's scope.
 
 ## File splitting
