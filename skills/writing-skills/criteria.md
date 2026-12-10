@@ -1,6 +1,6 @@
 # Criteria
 
-Each section is the full brief for one audit subagent. When writing, every draft meets them all.
+Each section is the full brief for one audit subagent. When writing, every file meets them all.
 
 ## 1. Contents
 1. Duplicate rules

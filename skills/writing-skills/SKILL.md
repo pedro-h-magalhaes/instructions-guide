@@ -8,22 +8,20 @@ description: Use when the user asks to create, write, name, clean up, simplify, 
 ## 1. Hard rules
 
 1. Never tie a file to the project or the user (their files, folders, context or case), unless the user asks.
-2. Never write the first draft yourself: always a fresh subagent that doesn't inherit this conversation.
-3. Keep the source's language and voice.
+2. Keep the source's language and voice.
 
 ## 2. Workflow
 
 1. Pick the mode:
    1. A new instruction file, whenever a skill is created: go to step 2.
-   2. Existing files, smaller and less tangled, with the same behavior: go to step 4.
+   2. Existing files, smaller and less tangled, with the same behavior: go to step 3.
    3. Both modes follow [criteria.md](criteria.md).
-2. Draft in a fresh subagent (9.1).
-3. Adjust with the user (9.2). End.
-4. Audit: one subagent per criterion, in parallel (10.2).
-5. Merge the reports (10.3).
-6. Apply the safe changes in a worktree (10.4).
-7. Present behavior changes and conflicts to the user (10.5).
-8. Apply the user's answers (10.6).
+2. Write the file (9). End.
+3. Audit: one subagent per criterion, in parallel (10.2).
+4. Merge the reports (10.3).
+5. Apply the safe changes in a worktree (10.4).
+6. Present behavior changes and conflicts to the user (10.5).
+7. Apply the user's answers (10.6).
 
 ## 3. Naming skills
 
@@ -71,7 +69,7 @@ description: Use when the user asks to create, write, name, clean up, simplify, 
 > [!NOTE] Example
 > **User:** Check this rental contract before I sign it
 >
-> **Description:** `Use when the user asks to review a contract, or to draft, edit or update one.`
+> **Description:** `Use when the user asks to review a contract, or to write, edit or update one.`
 
 ## 5. Writing the hard rules section
 
@@ -122,34 +120,17 @@ description: Use when the user asks to create, write, name, clean up, simplify, 
 
 ## 9. Write
 
-### 9.1 Draft
-
-1. Start a fresh subagent.
-2. Give it:
-   1. what the file must do, in the user's words
-   2. where to save it
-   3. the "Drafter rules" below, copied verbatim
-   4. the "Writing examples" section, copied verbatim
-   5. for a skill, the "Naming skills", "Writing skill descriptions", "Writing the hard rules section" and "Writing the workflow" sections, copied verbatim
-   6. the path of [criteria.md](criteria.md)
-   7. for a skill, the path of [templates/skill.md](templates/skill.md), to fill in
-
-Drafter rules:
-
-1. The file serves anyone, in any project: it depends on no file, folder or context of the project or the user. Don't read the repository or other skills as models.
-2. Research and read the material behind it (book, method, documentation) and use it as the source of the content.
-3. For a skill, read first Anthropic's official Agent Skills documentation and authoring best practices.
-4. Keep it lean, and follow criteria.md as you write.
-5. Reply with the paths of the files created and the sources used.
-
-### 9.2 Adjust
-
-1. Make later adjustments in this conversation, without reintroducing dependencies on the project or the user.
-2. Before showing the user, check that none is left.
+1. Research and read the material behind the file (book, method, documentation) and use it as the source of the content.
+2. For a skill, read first Anthropic's official Agent Skills documentation and authoring best practices.
+3. Don't use the repository or other skills as models.
+4. Follow "Writing examples" and, for a skill, "Naming skills", "Writing skill descriptions", "Writing the hard rules section" and "Writing the workflow".
+5. For a skill, fill in [templates/skill.md](templates/skill.md).
+6. Keep it lean, following [criteria.md](criteria.md).
+7. Before showing the user, check that no dependency on the project or the user is left.
 
 ## 10. Refactor
 
-Copy steps 4 to 8 of the Workflow as a checklist and track progress.
+Copy steps 3 to 7 of the Workflow as a checklist and track progress.
 
 ### 10.1 Scope
 
