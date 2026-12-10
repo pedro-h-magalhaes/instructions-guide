@@ -123,8 +123,8 @@ flowchart TD
 5. Write each exception as a sub-item of its rule, in this mold:
 
    ```
-   1. [rule]
-      1. Except [case].
+   [rule]
+      Except [case].
    ```
 6. When a part is used only at certain moments, split it out following [splitting-files.md](references/splitting-files.md).
 7. When the skill has a template, follow [writing-templates.md](references/writing-templates.md).
