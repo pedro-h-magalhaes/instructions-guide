@@ -19,15 +19,15 @@ description: Use when the user asks to create, write, name, edit, change, clean 
 
 ## 2. Workflow
 
-All paths follow sections 3 to 7.
+All paths follow section 3.
 
 ```mermaid
 flowchart TD
   S(["Skill is called"]) --> A{"Create, edit or refactor a skill?"}
-  A -->|Create| C0["Write the name and the description (8.1)"]
-  C0 --> C1["Confirm both with the user (8.1)"]
-  C1 --> C2["Confirm the hard rules with the user (8.2)"]
-  C2 --> C3["Write the rules (8.3)"]
+  A -->|Create| C0["Write the name and the description (4.1)"]
+  C0 --> C1["Confirm both with the user (4.1)"]
+  C1 --> C2["Confirm the hard rules with the user (4.2)"]
+  C2 --> C3["Write the rules (4.3)"]
   A -->|Edit| E1["Check the parts the edit touches against the criteria (editing.md 1.1)"]
   E1 --> E2["Tell the user where they break them (editing.md 1.2)"]
   E2 --> E3["Make the edit without editing defects (editing.md 1.3)"]
@@ -46,7 +46,9 @@ flowchart TD
   click R5 href "references/refactoring.md"
 ```
 
-## 3. Naming skills
+## 3. Criteria
+
+### 3.1 Naming skills
 
 1. A gerund, with a keyword the user would say when asking for the skill. Prefer, in order:
    1. the exact word of the request, or its most direct translation
@@ -70,7 +72,7 @@ flowchart TD
       >
       > **Name:** `red-teaming`
 
-## 4. Writing skill descriptions
+### 3.2 Writing skill descriptions
 
 1. Start with "Use when", then the trigger: what the user asks for or the situation, in the words the user would use.
 2. Put the main use case first.
@@ -94,7 +96,7 @@ flowchart TD
 >
 > **Description:** `Use when the user asks to review a contract, or to write, edit or update one.`
 
-## 5. Writing the hard rules section
+### 3.3 Writing the hard rules section
 
 1. Start the body with a "Hard rules" section, right after the title.
 2. A hard rule is something the agent must always do or never do, with no exception. It goes there only when all hold:
@@ -104,7 +106,7 @@ flowchart TD
 3. Confirm every hard rule with the user before writing the skill.
 4. With no rule that qualifies, leave the section out.
 
-## 6. Writing the workflow
+### 3.4 Writing the workflow
 
 1. Write the "Workflow" section by the shape of the skill:
    1. Linear steps: a numbered list.
@@ -114,9 +116,9 @@ flowchart TD
 3. Every rule is in "Hard rules", or hangs on a step as a sub-item, or, with no "Workflow", sits in its topic section.
 4. A rule that fits no step means a step is missing or the rule is surplus.
 
-## 7. Writing rules
+### 3.5 Writing rules
 
-### 7.1 Format
+#### 3.5.1 Format
 
 1. Write rules as lists.
 
@@ -139,7 +141,7 @@ flowchart TD
 7. When a part is used only at certain moments, split it out following [splitting-files.md](references/splitting-files.md).
 8. When the skill has a template, follow [writing-templates.md](references/writing-templates.md).
 
-### 7.2 Content
+#### 3.5.2 Content
 
 1. Don't write a rule for what the agent already does on its own, even when the user asks for it.
 2. Information is what the agent needs to act (where a file is, what a term means). Explanation is why.
@@ -148,21 +150,21 @@ flowchart TD
 5. Call each thing by one name everywhere.
 6. When writing an example, follow [writing-examples.md](references/writing-examples.md).
 
-## 8. Create
+## 4. Create
 
-### 8.1 Name and description
+### 4.1 Name and description
 
 1. Write a name following "Naming skills" and a description following "Writing skill descriptions".
 2. Confirm both with the user.
 
-### 8.2 Hard rules
+### 4.2 Hard rules
 
 1. Propose the hard rules following "Writing the hard rules section" and confirm them with the user.
 
-### 8.3 Rules
+### 4.3 Rules
 
 1. Research and read the material behind the skill (book, method, documentation) and use it as the source of the content.
 2. Read first Anthropic's official Agent Skills documentation and authoring best practices.
 3. Don't use the repository or other skills as models.
-4. Fill in [templates/skill.md](templates/skill.md), following sections 3 to 7.
+4. Fill in [templates/skill.md](templates/skill.md), following section 3.
 5. Before showing the user, check that no dependency on the project or the user is left.

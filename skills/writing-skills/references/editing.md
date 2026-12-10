@@ -4,7 +4,7 @@ The edit makes the behavior the user decided: the skill now does X, no longer do
 
 ## 1. Workflow
 
-1. Check the parts of the skill the edit touches against sections 3 to 7 of [SKILL.md](../SKILL.md).
+1. Check the parts of the skill the edit touches against section 3 of [SKILL.md](../SKILL.md).
 2. Tell the user where those parts break them, before editing.
 3. Make the edit:
    1. Before adding a rule, find its step. If a similar rule is already there, change it instead of adding another.
