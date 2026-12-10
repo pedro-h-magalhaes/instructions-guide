@@ -80,13 +80,11 @@ description: Use when the user asks to create, write, name, clean up, simplify, 
 ## 5. Writing the hard rules section
 
 1. Start the body with a "Hard rules" section, right after the title.
-2. A rule goes there only when all hold:
+2. A hard rule is something the agent must always do or never do. It goes there only when all hold:
    1. it holds in every step of the skill;
    2. breaking it ruins the result or can't be undone;
    3. the agent would break it without being told.
-3. Routing (which mode to use, which file to read) is not a hard rule.
-4. With no rule that qualifies, leave the section out.
-5. No overview, purpose or "when to use" in the body.
+3. With no rule that qualifies, leave the section out.
 
 ## 6. Writing the workflow
 
