@@ -29,7 +29,7 @@ flowchart TD
   S(["Skill is called"]) --> A{"Create, edit or refactor a skill?"}
   A -->|Create| C0["Write the name and the description (creating.md 1)"]
   C0 --> C1["Confirm both with the user (creating.md 1)"]
-  C1 --> C2["Propose the hard rules to the user (creating.md 2)"]
+  C1 --> C2["Confirm the hard rules with the user (creating.md 2)"]
   C2 --> C3["Write the rules (creating.md 3)"]
   A -->|Edit| E1["Check the parts the edit touches against the criteria (editing.md 1.1)"]
   E1 --> E2["Tell the user where they break them (editing.md 1.2)"]

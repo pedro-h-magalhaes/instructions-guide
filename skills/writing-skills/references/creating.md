@@ -3,11 +3,12 @@
 ## 1. Name and description
 
 1. Write a name and a description.
-2. Confirm both with the user.
+2. Confirm both with the user, before writing the skill.
 
 ## 2. Setting hard rules
 
 1. Propose the hard rules to the user.
+2. Confirm them with the user, before writing the skill.
 
 ## 3. Rules
 
