@@ -24,10 +24,10 @@ All paths follow sections 3 to 7.
 ```mermaid
 flowchart TD
   S(["Skill is called"]) --> A{"Create, edit or refactor a skill?"}
-  A -->|Create| C0["Write the name and the description (8.1)"]
-  C0 --> C1["Confirm both with the user (8.1)"]
-  C1 --> C2["Confirm the hard rules with the user (8.2)"]
-  C2 --> C3["Write the rules (8.3)"]
+  A -->|Create| C0["Write the name and the description (creating.md 1)"]
+  C0 --> C1["Confirm both with the user (creating.md 1)"]
+  C1 --> C2["Confirm the hard rules with the user (creating.md 2)"]
+  C2 --> C3["Write the rules (creating.md 3)"]
   A -->|Edit| E1["Check the parts the edit touches against the criteria (editing.md 1.1)"]
   E1 --> E2["Tell the user where they break them (editing.md 1.2)"]
   E2 --> E3["Make the edit without editing defects (editing.md 1.3)"]
@@ -36,6 +36,10 @@ flowchart TD
   R2 --> R3["Apply the safe changes in a worktree (refactoring.md 4)"]
   R3 --> R4["Present behavior changes and conflicts to the user (refactoring.md 5)"]
   R4 --> R5["Apply the user's answers (refactoring.md 6)"]
+  click C0 href "references/creating.md"
+  click C1 href "references/creating.md"
+  click C2 href "references/creating.md"
+  click C3 href "references/creating.md"
   click E1 href "references/editing.md"
   click E2 href "references/editing.md"
   click E3 href "references/editing.md"
@@ -148,22 +152,3 @@ flowchart TD
 4. When the user corrects a misunderstanding (they meant X, you understood Y), write only X.
 5. Call each thing by one name everywhere.
 6. When writing an example, follow [writing-examples.md](references/writing-examples.md).
-
-## 8. Create
-
-### 8.1 Name and description
-
-1. Write a name following "Naming skills criteria" and a description following "Description criteria".
-2. Confirm both with the user.
-
-### 8.2 Hard rules
-
-1. Propose the hard rules following "Hard rules criteria" and confirm them with the user.
-
-### 8.3 Rules
-
-1. Research and read the material behind the skill (book, method, documentation) and use it as the source of the content.
-2. Read first Anthropic's official Agent Skills documentation and authoring best practices.
-3. Don't use the repository or other skills as models.
-4. Fill in [templates/skill.md](templates/skill.md), following sections 3 to 7.
-5. Before showing the user, check that no dependency on the project or the user is left.
