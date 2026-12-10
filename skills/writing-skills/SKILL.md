@@ -7,8 +7,10 @@ description: Use when the user asks to create, write, name, edit, change, clean 
 
 ## 1. Hard rules
 
-1. Never tie a skill to the project or the user (their files, folders, context or case), unless the user asks.
-2. Write every skill file in English. Only examples, and words with no good English translation, stay in the language the user asks for.
+1. Never tie a skill to the project or the user (their files, folders, context or case).
+   1. Except when the user asks.
+2. Write every skill file in English.
+   1. Except examples, and words with no good English translation: they stay in the language the user asks for.
 3. Write what to do and the information needed to do it, never why.
 
 ## 2. Workflow
@@ -118,8 +120,9 @@ flowchart TD
    1. If the rest still makes sense alone, they are two rules: split them into sibling items.
    2. If the rest loses meaning, the part depends on it: make it a sub-item, with the condition in the parent.
 4. Keep each rule to one direct sentence.
-5. When a part is used only at certain moments, split it out following [splitting-files.md](references/splitting-files.md).
-6. When the skill has a template, follow [writing-templates.md](references/writing-templates.md).
+5. Write each exception as a sub-item of its rule, starting with "Except".
+6. When a part is used only at certain moments, split it out following [splitting-files.md](references/splitting-files.md).
+7. When the skill has a template, follow [writing-templates.md](references/writing-templates.md).
 
 ### 7.2 Content
 
